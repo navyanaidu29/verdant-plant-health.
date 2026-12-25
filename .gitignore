@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+data/
+archive.zip
+models/*
+!models/plant_disease_model.keras
+!models/class_names.json
+!models/evaluation.json
